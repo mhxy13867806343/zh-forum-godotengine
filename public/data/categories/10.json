@@ -99,7 +99,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 50,
+      "views": 51,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Fullmetal_Phys",
@@ -161,7 +161,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 112,
+      "views": 114,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -559,7 +559,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 730,
+      "views": 731,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "theghostronaut",
@@ -1032,7 +1032,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 88,
+      "views": 89,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "neropatti",
@@ -1180,7 +1180,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 108,
+      "views": 109,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -1251,7 +1251,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 202,
+      "views": 205,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "system",
@@ -1573,7 +1573,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 121,
+      "views": 122,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "system",
@@ -1885,7 +1885,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 4684,
+      "views": 4686,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "nathan.nhu",
@@ -1961,7 +1961,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 589,
+      "views": 591,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2097,7 +2097,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 157,
+      "views": 158,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Phoenix_Schmitt",
@@ -2247,7 +2247,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 196,
+      "views": 197,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -2371,7 +2371,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1357,
+      "views": 1359,
       "like_count": 6,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2721,7 +2721,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 101,
+      "views": 103,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3455,9 +3455,9 @@
       "id": 143656,
       "title": "How to use surface normals for a cell shader and not the normal to veiw",
       "slug": "how-to-use-surface-normals-for-a-cell-shader-and-not-the-normal-to-veiw",
-      "posts_count": 19,
+      "posts_count": 20,
       "reply_count": 14,
-      "highest_post_number": 19,
+      "highest_post_number": 20,
       "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/c/d/cdcb886395ffa1cc62b6b9fa5a5a9ba6a63add82_2_1024x276.png",
       "created_at": "2026-08-31T12:48:22.252Z",
       "last_posted_at": "2026-09-01T00:55:07.775Z",
@@ -3468,7 +3468,7 @@
       "pinned": false,
       "unpinned": null,
       "visible": true,
-      "closed": false,
+      "closed": true,
       "archived": false,
       "bookmarked": null,
       "liked": null,
@@ -3490,21 +3490,28 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 329,
-      "like_count": 3,
+      "views": 331,
+      "like_count": 4,
       "has_summary": false,
       "last_poster_username": "normalized",
       "category_id": 10,
       "op_like_count": 0,
       "pinned_globally": false,
       "featured_link": null,
-      "has_accepted_answer": false,
+      "has_accepted_answer": true,
       "can_vote": false,
       "posters": [
         {
           "extras": null,
           "description": "Original Poster",
           "user_id": 43721,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster, Accepted Answer",
+          "user_id": 39322,
           "primary_group_id": null,
           "flair_group_id": null
         },
@@ -3516,9 +3523,9 @@
           "flair_group_id": null
         },
         {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 39322,
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": -1,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -4049,7 +4056,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 107,
+      "views": 109,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4197,7 +4204,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 259,
+      "views": 260,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4266,7 +4273,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 335,
+      "views": 336,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "system",
@@ -4335,7 +4342,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 93,
+      "views": 94,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "conz3d",
@@ -4539,7 +4546,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 2130,
+      "views": 2132,
       "like_count": 75,
       "has_summary": true,
       "last_poster_username": "wchc",
@@ -4767,7 +4774,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 521,
+      "views": 525,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "strobe_deserving369",
@@ -5086,7 +5093,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 955,
+      "views": 959,
       "like_count": 6,
       "has_summary": true,
       "last_poster_username": "normalized",
@@ -5224,7 +5231,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 175,
+      "views": 177,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -5360,7 +5367,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1641,
+      "views": 1644,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "ryan_velthuijzen",
@@ -5443,7 +5450,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 213,
+      "views": 214,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "rainerdeyke",
@@ -5653,7 +5660,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1989,
+      "views": 1992,
       "like_count": 39,
       "has_summary": true,
       "last_poster_username": "system",
@@ -5920,7 +5927,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 130,
+      "views": 131,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Sami",
@@ -6187,7 +6194,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 141,
+      "views": 143,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "Calinou",
@@ -6549,7 +6556,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 297,
+      "views": 298,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "fuwan722",
@@ -7083,7 +7090,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 175,
+      "views": 176,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "darnok1",
@@ -7145,7 +7152,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 126,
+      "views": 127,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -7285,7 +7292,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 104,
+      "views": 105,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "luqtas",
@@ -7357,7 +7364,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 291,
+      "views": 300,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "NerdCat",
@@ -7839,7 +7846,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 97,
+      "views": 98,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -8044,7 +8051,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 219,
+      "views": 220,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "hkv",
@@ -8118,7 +8125,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 379,
+      "views": 383,
       "like_count": 13,
       "has_summary": false,
       "last_poster_username": "oberyn1144_0",
@@ -8199,7 +8206,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 293,
+      "views": 294,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -8317,5 +8324,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-30T04:45:56.475Z"
+  "updated_at": "2026-11-30T17:34:55.891Z"
 }
