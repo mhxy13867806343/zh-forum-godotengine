@@ -7,7 +7,7 @@
       "id": 5,
       "title": "Welcome to the Godot Forum! :wave:",
       "slug": "welcome-to-the-godot-forum",
-      "posts_count": 302,
+      "posts_count": 301,
       "reply_count": 62,
       "highest_post_number": 331,
       "image_url": null,
@@ -28,7 +28,7 @@
       "unicode_title": "Welcome to the Godot Forum! 👋",
       "tags": [],
       "tags_descriptions": {},
-      "views": 30864,
+      "views": 30879,
       "like_count": 1479,
       "has_summary": true,
       "last_poster_username": "Fred-The-Inventor",
@@ -62,7 +62,7 @@
         {
           "extras": null,
           "description": "Recent Poster",
-          "user_id": 56970,
+          "user_id": 56589,
           "primary_group_id": null,
           "flair_group_id": null
         },
@@ -100,7 +100,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1808,
+      "views": 1809,
       "like_count": 10,
       "has_summary": false,
       "last_poster_username": "redflare",
@@ -148,18 +148,221 @@
       ]
     },
     {
+      "fancy_title": "I&rsquo;m building a hobby game development studio for free-to-play, open-source games",
+      "id": 148185,
+      "title": "I'm building a hobby game development studio for free-to-play, open-source games",
+      "slug": "im-building-a-hobby-game-development-studio-for-free-to-play-open-source-games",
+      "posts_count": 4,
+      "reply_count": 1,
+      "highest_post_number": 4,
+      "image_url": null,
+      "created_at": "2026-12-06T18:52:32.199Z",
+      "last_posted_at": "2026-12-07T01:22:09.992Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T01:22:09.992Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "views": 54,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "Free_Game_Society",
+      "category_id": 4,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user_id": 56716,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 49929,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Class vs Dictionary for (struct-like) data storage",
+      "id": 147915,
+      "title": "Class vs Dictionary for (struct-like) data storage",
+      "slug": "class-vs-dictionary-for-struct-like-data-storage",
+      "posts_count": 19,
+      "reply_count": 11,
+      "highest_post_number": 19,
+      "image_url": null,
+      "created_at": "2026-11-30T11:22:10.539Z",
+      "last_posted_at": "2026-12-07T01:08:46.627Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T01:08:46.627Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 278,
+      "like_count": 15,
+      "has_summary": false,
+      "last_poster_username": "brohd11",
+      "category_id": 4,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 56785,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 48627,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 56703,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 39322,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 40758,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "LLM&rsquo;s are overqualified",
+      "id": 148129,
+      "title": "LLM's are overqualified",
+      "slug": "llms-are-overqualified",
+      "posts_count": 43,
+      "reply_count": 39,
+      "highest_post_number": 43,
+      "image_url": null,
+      "created_at": "2026-12-05T16:43:43.208Z",
+      "last_posted_at": "2026-12-07T01:03:39.898Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T01:03:39.898Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "views": 314,
+      "like_count": 48,
+      "has_summary": false,
+      "last_poster_username": "Cheese_Grinder",
+      "category_id": 4,
+      "op_like_count": 2,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user_id": 56271,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 6635,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 43331,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 39322,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 49186,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
       "fancy_title": "LLMs aren&rsquo;t faster for coding - here&rsquo;s some results",
       "id": 147836,
       "title": "LLMs aren't faster for coding - here's some results",
       "slug": "llms-arent-faster-for-coding-heres-some-results",
-      "posts_count": 135,
-      "reply_count": 110,
-      "highest_post_number": 135,
+      "posts_count": 136,
+      "reply_count": 111,
+      "highest_post_number": 136,
       "image_url": "https://forum.godotengine.org/uploads/default/original/3X/c/e/ceb4a905e6873a0b94f070a0b0df50efd15f6c1f.png",
       "created_at": "2026-11-27T17:19:25.995Z",
-      "last_posted_at": "2026-12-06T16:56:35.290Z",
+      "last_posted_at": "2026-12-07T00:46:11.784Z",
       "bumped": true,
-      "bumped_at": "2026-12-06T16:56:35.290Z",
+      "bumped_at": "2026-12-07T00:46:11.784Z",
       "archetype": "regular",
       "unseen": false,
       "pinned": false,
@@ -177,10 +380,10 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1033,
-      "like_count": 219,
+      "views": 1080,
+      "like_count": 220,
       "has_summary": true,
-      "last_poster_username": "FrozenFried",
+      "last_poster_username": "normalized",
       "category_id": 4,
       "op_like_count": 4,
       "pinned_globally": false,
@@ -204,6 +407,95 @@
         {
           "extras": null,
           "description": "Frequent Poster",
+          "user_id": 21837,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 52669,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 39322,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Abducktion - game idea (previously Meteor Miner, Lonely Asteroid)",
+      "id": 142845,
+      "title": "Abducktion - game idea (previously Meteor Miner, Lonely Asteroid)",
+      "slug": "abducktion-game-idea-previously-meteor-miner-lonely-asteroid",
+      "posts_count": 76,
+      "reply_count": 71,
+      "highest_post_number": 76,
+      "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/0/e/0e8b6f9b2729bd69d9c8b4a92cde7ad74c862a87_2_1024x576.png",
+      "created_at": "2026-08-10T22:40:58.152Z",
+      "last_posted_at": "2026-12-06T23:18:42.146Z",
+      "bumped": true,
+      "bumped_at": "2026-12-06T23:18:42.146Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 19,
+          "name": "2d",
+          "slug": "2d"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 1191,
+      "like_count": 51,
+      "has_summary": true,
+      "last_poster_username": "renevanderark",
+      "category_id": 4,
+      "op_like_count": 1,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user_id": 21837,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 49170,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 10149,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
           "user_id": 39322,
           "primary_group_id": null,
           "flair_group_id": null
@@ -211,32 +503,95 @@
         {
           "extras": null,
           "description": "Recent Poster",
-          "user_id": 21837,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 52669,
+          "user_id": 48627,
           "primary_group_id": null,
           "flair_group_id": null
         }
       ]
     },
     {
-      "fancy_title": "Class vs Dictionary for (struct-like) data storage",
-      "id": 147915,
-      "title": "Class vs Dictionary for (struct-like) data storage",
-      "slug": "class-vs-dictionary-for-struct-like-data-storage",
-      "posts_count": 14,
-      "reply_count": 7,
-      "highest_post_number": 14,
+      "fancy_title": "Game Development Long Term Group",
+      "id": 148162,
+      "title": "Game Development Long Term Group",
+      "slug": "game-development-long-term-group",
+      "posts_count": 4,
+      "reply_count": 0,
+      "highest_post_number": 4,
       "image_url": null,
-      "created_at": "2026-11-30T11:22:10.539Z",
-      "last_posted_at": "2026-12-06T11:57:59.084Z",
+      "created_at": "2026-12-06T10:53:37.931Z",
+      "last_posted_at": "2026-12-06T14:36:49.432Z",
       "bumped": true,
-      "bumped_at": "2026-12-06T11:57:59.084Z",
+      "bumped_at": "2026-12-06T14:36:49.432Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 78,
+      "like_count": 7,
+      "has_summary": false,
+      "last_poster_username": "NOTIdealDev",
+      "category_id": 4,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 56813,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 6635,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 410,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 48627,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Looking for a godot teamate",
+      "id": 148163,
+      "title": "Looking for a godot teamate",
+      "slug": "looking-for-a-godot-teamate",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-12-06T10:53:50.196Z",
+      "last_posted_at": "2026-12-06T10:59:08.550Z",
+      "bumped": true,
+      "bumped_at": "2026-12-06T10:59:08.550Z",
       "archetype": "regular",
       "unseen": false,
       "pinned": false,
@@ -256,13 +611,28 @@
           "id": 13,
           "name": "gdscript",
           "slug": "gdscript"
+        },
+        {
+          "id": 19,
+          "name": "2d",
+          "slug": "2d"
+        },
+        {
+          "id": 21,
+          "name": "game",
+          "slug": "game"
+        },
+        {
+          "id": 20,
+          "name": "3d",
+          "slug": "3d"
         }
       ],
       "tags_descriptions": {},
-      "views": 236,
-      "like_count": 13,
+      "views": 61,
+      "like_count": 2,
       "has_summary": false,
-      "last_poster_username": "chillsimon",
+      "last_poster_username": "athousandships",
       "category_id": 4,
       "op_like_count": 0,
       "pinned_globally": false,
@@ -270,37 +640,16 @@
       "has_accepted_answer": false,
       "posters": [
         {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 56755,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
           "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 56785,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 39322,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 4866,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 40758,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 48627,
+          "description": "Most Recent Poster",
+          "user_id": 6635,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -330,7 +679,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 168,
+      "views": 177,
       "like_count": 13,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -378,77 +727,6 @@
       ]
     },
     {
-      "fancy_title": "LLM&rsquo;s are overqualified",
-      "id": 148129,
-      "title": "LLM's are overqualified",
-      "slug": "llms-are-overqualified",
-      "posts_count": 7,
-      "reply_count": 3,
-      "highest_post_number": 7,
-      "image_url": null,
-      "created_at": "2026-12-05T16:43:43.208Z",
-      "last_posted_at": "2026-12-05T19:06:36.192Z",
-      "bumped": true,
-      "bumped_at": "2026-12-05T19:06:36.192Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [],
-      "tags_descriptions": {},
-      "views": 130,
-      "like_count": 20,
-      "has_summary": false,
-      "last_poster_username": "normalized",
-      "category_id": 4,
-      "op_like_count": 2,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 56271,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 11904,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 52669,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 6635,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 39322,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
       "fancy_title": "Godot 4.x on the Raspberry Pi",
       "id": 34417,
       "title": "Godot 4.x on the Raspberry Pi",
@@ -478,7 +756,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 15471,
+      "views": 15478,
       "like_count": 33,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -555,7 +833,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 2479,
+      "views": 2489,
       "like_count": 399,
       "has_summary": true,
       "last_poster_username": "athousandships",
@@ -626,7 +904,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 219,
+      "views": 224,
       "like_count": 17,
       "has_summary": false,
       "last_poster_username": "queenie",
@@ -697,7 +975,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 571,
+      "views": 581,
       "like_count": 28,
       "has_summary": false,
       "last_poster_username": "rkawx",
@@ -768,7 +1046,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 32,
+      "views": 34,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "wide-context",
@@ -854,7 +1132,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 607,
+      "views": 609,
       "like_count": 15,
       "has_summary": false,
       "last_poster_username": "Cheese_Grinder",
@@ -936,7 +1214,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 551,
+      "views": 553,
       "like_count": 54,
       "has_summary": false,
       "last_poster_username": "landru729",
@@ -1013,12 +1291,12 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 288,
-      "like_count": 29,
+      "views": 297,
+      "like_count": 30,
       "has_summary": false,
       "last_poster_username": "FrozenFried",
       "category_id": 4,
-      "op_like_count": 1,
+      "op_like_count": 2,
       "pinned_globally": false,
       "featured_link": null,
       "has_accepted_answer": false,
@@ -1084,7 +1362,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1008,
+      "views": 1015,
       "like_count": 125,
       "has_summary": true,
       "last_poster_username": "ansihex",
@@ -1259,88 +1537,6 @@
       ]
     },
     {
-      "fancy_title": "Abducktion - game idea (previously Meteor Miner, Lonely Asteroid)",
-      "id": 142845,
-      "title": "Abducktion - game idea (previously Meteor Miner, Lonely Asteroid)",
-      "slug": "abducktion-game-idea-previously-meteor-miner-lonely-asteroid",
-      "posts_count": 64,
-      "reply_count": 59,
-      "highest_post_number": 64,
-      "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/0/e/0e8b6f9b2729bd69d9c8b4a92cde7ad74c862a87_2_1024x576.png",
-      "created_at": "2026-08-10T22:40:58.152Z",
-      "last_posted_at": "2026-11-29T14:05:20.293Z",
-      "bumped": true,
-      "bumped_at": "2026-11-29T14:05:20.293Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 19,
-          "name": "2d",
-          "slug": "2d"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 1155,
-      "like_count": 44,
-      "has_summary": true,
-      "last_poster_username": "renevanderark",
-      "category_id": 4,
-      "op_like_count": 1,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 21837,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 49170,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 10149,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 39322,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 48627,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
       "fancy_title": "NVIDIA PhysX open source!",
       "id": 107492,
       "title": "NVIDIA PhysX open source!",
@@ -1370,7 +1566,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1149,
+      "views": 1151,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "flamenco687",
@@ -1441,7 +1637,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 421,
+      "views": 423,
       "like_count": 33,
       "has_summary": false,
       "last_poster_username": "flamenco687",
@@ -1770,7 +1966,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 176,
+      "views": 177,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "davcri",
@@ -1960,7 +2156,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 672,
+      "views": 673,
       "like_count": 30,
       "has_summary": false,
       "last_poster_username": "SpaghettiCoder",
@@ -2031,7 +2227,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 503,
+      "views": 507,
       "like_count": 31,
       "has_summary": true,
       "last_poster_username": "artemisia",
@@ -2171,7 +2367,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 591,
+      "views": 592,
       "like_count": 27,
       "has_summary": false,
       "last_poster_username": "Manu3D",
@@ -2375,7 +2571,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 171,
+      "views": 173,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "renevanderark",
@@ -2594,7 +2790,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1450,
+      "views": 1451,
       "like_count": 37,
       "has_summary": false,
       "last_poster_username": "ansihex",
@@ -2792,7 +2988,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 18413,
+      "views": 18423,
       "like_count": 36,
       "has_summary": false,
       "last_poster_username": "substain",
@@ -3081,7 +3277,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 303,
+      "views": 308,
       "like_count": 16,
       "has_summary": false,
       "last_poster_username": "artemisia",
@@ -3273,7 +3469,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 403,
+      "views": 406,
       "like_count": 15,
       "has_summary": false,
       "last_poster_username": "finitebanjo",
@@ -3344,7 +3540,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1274,
+      "views": 1275,
       "like_count": 74,
       "has_summary": true,
       "last_poster_username": "hungrycatgames",
@@ -3415,7 +3611,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 236,
+      "views": 237,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "artemisia",
@@ -3620,7 +3816,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 270,
+      "views": 271,
       "like_count": 19,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3756,7 +3952,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 7829,
+      "views": 7831,
       "like_count": 267,
       "has_summary": true,
       "last_poster_username": "artemisia",
@@ -4054,7 +4250,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 120,
+      "views": 121,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -4358,7 +4554,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 203,
+      "views": 204,
       "like_count": 8,
       "has_summary": false,
       "last_poster_username": "pauldrewett",
@@ -4495,7 +4691,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 227,
+      "views": 229,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "conz3d",
@@ -4566,7 +4762,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 213,
+      "views": 214,
       "like_count": 21,
       "has_summary": false,
       "last_poster_username": "hatmix",
@@ -4637,7 +4833,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 348,
+      "views": 351,
       "like_count": 28,
       "has_summary": false,
       "last_poster_username": "OleNic",
@@ -4779,7 +4975,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 545,
+      "views": 548,
       "like_count": 18,
       "has_summary": false,
       "last_poster_username": "Erich_L",
@@ -4850,7 +5046,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 3074,
+      "views": 3077,
       "like_count": 210,
       "has_summary": true,
       "last_poster_username": "Shreyans_Jain",
@@ -4921,7 +5117,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 168,
+      "views": 169,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "NOTIdealDev",
@@ -5034,7 +5230,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 284,
+      "views": 286,
       "like_count": 14,
       "has_summary": false,
       "last_poster_username": "gentlemanhal",
@@ -5317,7 +5513,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 313,
+      "views": 315,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "NOTIdealDev",
@@ -5574,7 +5770,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 550,
+      "views": 552,
       "like_count": 6,
       "has_summary": false,
       "last_poster_username": "mux213",
@@ -6018,7 +6214,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 608,
+      "views": 611,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "wangdiandao",
@@ -6061,7 +6257,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 176,
+      "views": 177,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "NOTIdealDev",
@@ -6306,7 +6502,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 135,
+      "views": 136,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "marceleonidas",
@@ -6369,7 +6565,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 263,
+      "views": 264,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "artemisia",
@@ -6963,7 +7159,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 470,
+      "views": 471,
       "like_count": 13,
       "has_summary": false,
       "last_poster_username": "Shailen_Chhetri",
@@ -7034,7 +7230,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1282,
+      "views": 1285,
       "like_count": 64,
       "has_summary": false,
       "last_poster_username": "artemisia",
@@ -7105,7 +7301,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 264,
+      "views": 265,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "Sitstoolong",
@@ -7212,7 +7408,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 201,
+      "views": 202,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "DeanOrTori",
@@ -7304,7 +7500,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 480,
+      "views": 481,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "kisg",
@@ -7374,7 +7570,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 422,
+      "views": 423,
       "like_count": 14,
       "has_summary": false,
       "last_poster_username": "weaselboy2",
@@ -7515,7 +7711,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 196,
+      "views": 197,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "mrpopo34",
@@ -7583,177 +7779,7 @@
           "flair_group_id": null
         }
       ]
-    },
-    {
-      "fancy_title": "Some textures turn black on mobile web export",
-      "id": 144776,
-      "title": "Some textures turn black on mobile web export",
-      "slug": "some-textures-turn-black-on-mobile-web-export",
-      "posts_count": 2,
-      "reply_count": 0,
-      "highest_post_number": 2,
-      "image_url": null,
-      "created_at": "2026-09-29T12:05:20.456Z",
-      "last_posted_at": "2026-09-29T12:22:43.574Z",
-      "bumped": true,
-      "bumped_at": "2026-09-29T12:22:43.574Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 21,
-          "name": "game",
-          "slug": "game"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 106,
-      "like_count": 1,
-      "has_summary": false,
-      "last_poster_username": "tibaverus",
-      "category_id": 4,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 53913,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 4936,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "I miss the scrollwheel up/down in editor",
-      "id": 144696,
-      "title": "I miss the scrollwheel up/down in editor",
-      "slug": "i-miss-the-scrollwheel-up-down-in-editor",
-      "posts_count": 5,
-      "reply_count": 1,
-      "highest_post_number": 5,
-      "image_url": null,
-      "created_at": "2026-09-26T21:30:55.281Z",
-      "last_posted_at": "2026-09-27T09:09:36.457Z",
-      "bumped": true,
-      "bumped_at": "2026-09-27T09:09:36.457Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [],
-      "tags_descriptions": {},
-      "views": 145,
-      "like_count": 2,
-      "has_summary": false,
-      "last_poster_username": "sb_gdf",
-      "category_id": 4,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 6126,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 38557,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 2982,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 54065,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Do Asset Store support FUNDING.yml?",
-      "id": 144678,
-      "title": "Do Asset Store support FUNDING.yml?",
-      "slug": "do-asset-store-support-funding-yml",
-      "posts_count": 2,
-      "reply_count": 0,
-      "highest_post_number": 2,
-      "image_url": "https://forum.godotengine.org/uploads/default/original/3X/a/3/a3b848d93f7e27015ce7e2ca00c2435fea697a31.png",
-      "created_at": "2026-09-26T15:50:52.841Z",
-      "last_posted_at": "2026-09-26T18:46:36.391Z",
-      "bumped": true,
-      "bumped_at": "2026-09-26T18:46:36.391Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [],
-      "tags_descriptions": {},
-      "views": 105,
-      "like_count": 0,
-      "has_summary": false,
-      "last_poster_username": "fireye04",
-      "category_id": 4,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 6126,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 31606,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
     }
   ],
-  "updated_at": "2026-12-06T18:21:19.192Z"
+  "updated_at": "2026-12-07T01:32:42.757Z"
 }
