@@ -78,7 +78,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 845,
+      "views": 847,
       "like_count": 28,
       "has_summary": false,
       "last_poster_username": "wchc",
@@ -122,7 +122,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 1952,
+      "views": 1953,
       "like_count": 26,
       "has_summary": false,
       "last_poster_username": "20degree",
@@ -167,14 +167,14 @@
       "id": 148195,
       "title": "Set Instance Shader Parameters in Import Script",
       "slug": "set-instance-shader-parameters-in-import-script",
-      "posts_count": 2,
+      "posts_count": 3,
       "reply_count": 0,
-      "highest_post_number": 2,
+      "highest_post_number": 3,
       "image_url": null,
       "created_at": "2026-12-06T22:20:21.013Z",
-      "last_posted_at": "2026-12-07T00:12:51.086Z",
+      "last_posted_at": "2026-12-07T09:41:38.976Z",
       "bumped": true,
-      "bumped_at": "2026-12-07T00:12:51.086Z",
+      "bumped_at": "2026-12-07T09:41:38.976Z",
       "archetype": "regular",
       "unseen": false,
       "pinned": false,
@@ -212,10 +212,10 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 27,
+      "views": 52,
       "like_count": 0,
       "has_summary": false,
-      "last_poster_username": "normalized",
+      "last_poster_username": "mrcdk",
       "category_id": 6,
       "op_like_count": 0,
       "pinned_globally": false,
@@ -230,9 +230,520 @@
           "flair_group_id": null
         },
         {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 39322,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
           "extras": "latest",
           "description": "Most Recent Poster",
-          "user_id": 39322,
+          "user_id": 2982,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Need advice on vehicle armor, crew systems, interaction points and entity communication in Godot 4.5.1",
+      "id": 148204,
+      "title": "Need advice on vehicle armor, crew systems, interaction points and entity communication in Godot 4.5.1",
+      "slug": "need-advice-on-vehicle-armor-crew-systems-interaction-points-and-entity-communication-in-godot-4-5-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://forum.godotengine.org/uploads/default/original/3X/8/a/8a45ce17af6e1d2d85b04270a1bb1664b0d1e374.jpeg",
+      "created_at": "2026-12-07T09:31:10.854Z",
+      "last_posted_at": "2026-12-07T09:31:10.942Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T09:31:10.942Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        },
+        {
+          "id": 21,
+          "name": "game",
+          "slug": "game"
+        },
+        {
+          "id": 20,
+          "name": "3d",
+          "slug": "3d"
+        },
+        {
+          "id": 68,
+          "name": "networking",
+          "slug": "networking"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 13,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "paleoaster_3d",
+      "category_id": 6,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user_id": 53607,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Animation Blend Space Bug",
+      "id": 148190,
+      "title": "Animation Blend Space Bug",
+      "slug": "animation-blend-space-bug",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": "https://forum.godotengine.org/uploads/default/original/3X/d/0/d0ad58411728d286a478474238f77f0b6565c7fb.gif",
+      "created_at": "2026-12-06T19:38:40.151Z",
+      "last_posted_at": "2026-12-07T09:20:11.132Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T09:20:11.132Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        },
+        {
+          "id": 19,
+          "name": "2d",
+          "slug": "2d"
+        },
+        {
+          "id": 61,
+          "name": "animation",
+          "slug": "animation"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 37,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "mrcdk",
+      "category_id": 6,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 49361,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 2982,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Are setters not supposed to trigger on a resource if one of its properties changes?",
+      "id": 102696,
+      "title": "Are setters not supposed to trigger on a resource if one of its properties changes?",
+      "slug": "are-setters-not-supposed-to-trigger-on-a-resource-if-one-of-its-properties-changes",
+      "posts_count": 7,
+      "reply_count": 5,
+      "highest_post_number": 7,
+      "image_url": null,
+      "created_at": "2025-02-20T19:38:15.580Z",
+      "last_posted_at": "2026-12-07T09:15:10.027Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T09:15:10.027Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 362,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "louisv",
+      "category_id": 6,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 19204,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 11904,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 57047,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "I&rsquo;m confused about class names",
+      "id": 148201,
+      "title": "I'm confused about class names",
+      "slug": "im-confused-about-class-names",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-12-07T07:29:31.735Z",
+      "last_posted_at": "2026-12-07T09:10:00.139Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T09:10:00.139Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        },
+        {
+          "id": 19,
+          "name": "2d",
+          "slug": "2d"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 34,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "tibaverus",
+      "category_id": 7,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 56701,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 51139,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 4936,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Best/proper way to do UI sounds (hover/click)?",
+      "id": 39081,
+      "title": "Best/proper way to do UI sounds (hover/click)?",
+      "slug": "best-proper-way-to-do-ui-sounds-hover-click",
+      "posts_count": 7,
+      "reply_count": 2,
+      "highest_post_number": 9,
+      "image_url": null,
+      "created_at": "2023-12-22T19:19:25.113Z",
+      "last_posted_at": "2026-12-07T08:34:29.016Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T08:34:29.016Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 7795,
+      "like_count": 23,
+      "has_summary": false,
+      "last_poster_username": "vewdev",
+      "category_id": 13,
+      "op_like_count": 1,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": true,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 355,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Accepted Answer",
+          "user_id": 2982,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": -1,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 744,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 48888,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "[v4.8] - Can both Windows 11 and macOS platforms be exported under Linux Godot Engine?",
+      "id": 148196,
+      "title": "[v4.8] - Can both Windows 11 and macOS platforms be exported under Linux Godot Engine?",
+      "slug": "v4-8-can-both-windows-11-and-macos-platforms-be-exported-under-linux-godot-engine",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-12-06T23:42:14.414Z",
+      "last_posted_at": "2026-12-07T02:02:26.568Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T02:02:26.568Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 13,
+          "name": "gdscript",
+          "slug": "gdscript"
+        },
+        {
+          "id": 19,
+          "name": "2d",
+          "slug": "2d"
+        },
+        {
+          "id": 21,
+          "name": "game",
+          "slug": "game"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 44,
+      "like_count": 0,
+      "has_summary": false,
+      "last_poster_username": "tibaverus",
+      "category_id": 6,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 34736,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 4936,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "Broken script creation/names/shown path?",
+      "id": 147718,
+      "title": "Broken script creation/names/shown path?",
+      "slug": "broken-script-creation-names-shown-path",
+      "posts_count": 14,
+      "reply_count": 9,
+      "highest_post_number": 14,
+      "image_url": null,
+      "created_at": "2026-11-23T21:10:55.917Z",
+      "last_posted_at": "2026-12-07T01:40:48.211Z",
+      "bumped": true,
+      "bumped_at": "2026-12-07T01:40:48.211Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 225,
+      "like_count": 3,
+      "has_summary": false,
+      "last_poster_username": "FrozenFried",
+      "category_id": 7,
+      "op_like_count": 0,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 55910,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user_id": 11904,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 56124,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 52669,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -268,7 +779,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 56,
+      "views": 70,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "brohd11",
@@ -296,140 +807,6 @@
           "extras": "latest",
           "description": "Most Recent Poster",
           "user_id": 40758,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "[v4.8] - Can both Windows 11 and macOS platforms be exported under Linux Godot Engine?",
-      "id": 148196,
-      "title": "[v4.8] - Can both Windows 11 and macOS platforms be exported under Linux Godot Engine?",
-      "slug": "v4-8-can-both-windows-11-and-macos-platforms-be-exported-under-linux-godot-engine",
-      "posts_count": 1,
-      "reply_count": 0,
-      "highest_post_number": 1,
-      "image_url": null,
-      "created_at": "2026-12-06T23:42:14.414Z",
-      "last_posted_at": "2026-12-06T23:42:14.485Z",
-      "bumped": true,
-      "bumped_at": "2026-12-06T23:42:14.485Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        },
-        {
-          "id": 19,
-          "name": "2d",
-          "slug": "2d"
-        },
-        {
-          "id": 21,
-          "name": "game",
-          "slug": "game"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 14,
-      "like_count": 0,
-      "has_summary": false,
-      "last_poster_username": "savantsavior",
-      "category_id": 6,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": "latest single",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 34736,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Broken script creation/names/shown path?",
-      "id": 147718,
-      "title": "Broken script creation/names/shown path?",
-      "slug": "broken-script-creation-names-shown-path",
-      "posts_count": 13,
-      "reply_count": 8,
-      "highest_post_number": 13,
-      "image_url": null,
-      "created_at": "2026-11-23T21:10:55.917Z",
-      "last_posted_at": "2026-12-06T22:43:26.132Z",
-      "bumped": true,
-      "bumped_at": "2026-12-06T22:43:26.132Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 209,
-      "like_count": 3,
-      "has_summary": false,
-      "last_poster_username": "gostop",
-      "category_id": 7,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 55910,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 11904,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 52669,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 56124,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -475,7 +852,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 61,
+      "views": 71,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "dillypeachy",
@@ -543,7 +920,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 45,
+      "views": 51,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "iridescent_everest",
@@ -564,70 +941,6 @@
           "extras": null,
           "description": "Recent Poster, Accepted Answer",
           "user_id": 2982,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Animation Blend Space Bug",
-      "id": 148190,
-      "title": "Animation Blend Space Bug",
-      "slug": "animation-blend-space-bug",
-      "posts_count": 1,
-      "reply_count": 0,
-      "highest_post_number": 1,
-      "image_url": "https://forum.godotengine.org/uploads/default/original/3X/d/0/d0ad58411728d286a478474238f77f0b6565c7fb.gif",
-      "created_at": "2026-12-06T19:38:40.151Z",
-      "last_posted_at": "2026-12-06T19:38:40.221Z",
-      "bumped": true,
-      "bumped_at": "2026-12-06T19:38:40.221Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        },
-        {
-          "id": 19,
-          "name": "2d",
-          "slug": "2d"
-        },
-        {
-          "id": 61,
-          "name": "animation",
-          "slug": "animation"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 22,
-      "like_count": 0,
-      "has_summary": false,
-      "last_poster_username": "poppnfr3shh",
-      "category_id": 6,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": "latest single",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 49361,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -663,7 +976,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 189,
+      "views": 197,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Vectrex",
@@ -691,74 +1004,6 @@
           "extras": "latest",
           "description": "Most Recent Poster",
           "user_id": 57042,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Are setters not supposed to trigger on a resource if one of its properties changes?",
-      "id": 102696,
-      "title": "Are setters not supposed to trigger on a resource if one of its properties changes?",
-      "slug": "are-setters-not-supposed-to-trigger-on-a-resource-if-one-of-its-properties-changes",
-      "posts_count": 6,
-      "reply_count": 4,
-      "highest_post_number": 6,
-      "image_url": null,
-      "created_at": "2025-02-20T19:38:15.580Z",
-      "last_posted_at": "2026-12-06T18:47:19.487Z",
-      "bumped": true,
-      "bumped_at": "2026-12-06T18:47:19.487Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 353,
-      "like_count": 0,
-      "has_summary": false,
-      "last_poster_username": "louisv",
-      "category_id": 6,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 19204,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 11904,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster",
-          "user_id": 57047,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -804,7 +1049,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 30,
+      "views": 34,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -865,7 +1110,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 41,
+      "views": 44,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -926,7 +1171,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 93,
+      "views": 95,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "tibaverus",
@@ -994,7 +1239,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 60,
+      "views": 67,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "AZthemute",
@@ -1060,7 +1305,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 68,
+      "views": 70,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "_imortal_0",
@@ -1121,7 +1366,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 38,
+      "views": 41,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -1129,7 +1374,7 @@
       "op_like_count": 0,
       "pinned_globally": false,
       "featured_link": null,
-      "has_accepted_answer": false,
+      "has_accepted_answer": true,
       "posters": [
         {
           "extras": null,
@@ -1140,7 +1385,7 @@
         },
         {
           "extras": "latest",
-          "description": "Most Recent Poster",
+          "description": "Most Recent Poster, Accepted Answer",
           "user_id": 2982,
           "primary_group_id": null,
           "flair_group_id": null
@@ -1192,7 +1437,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 95,
+      "views": 102,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "damny12",
@@ -1272,7 +1517,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 897,
+      "views": 901,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "tequila412",
@@ -1359,7 +1604,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1239,
+      "views": 1241,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "muzaba3",
@@ -1422,7 +1667,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 113,
+      "views": 118,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -1499,7 +1744,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 71,
+      "views": 72,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -1562,7 +1807,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 129,
+      "views": 132,
       "like_count": 12,
       "has_summary": false,
       "last_poster_username": "ansihex",
@@ -1654,7 +1899,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 62,
+      "views": 64,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "fabfrazz",
@@ -1715,7 +1960,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 59,
+      "views": 66,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "fabfrazz",
@@ -1781,7 +2026,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 82,
+      "views": 88,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "tam_the_computer_wiz",
@@ -1859,7 +2104,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 74,
+      "views": 77,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "struhy_xd",
@@ -1937,7 +2182,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 47,
+      "views": 49,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -1998,7 +2243,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 54,
+      "views": 55,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "somian",
@@ -2064,7 +2309,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 36,
+      "views": 39,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "FrozenFried",
@@ -2191,7 +2436,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 42,
+      "views": 44,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Vachivenza",
@@ -2252,7 +2497,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 49,
+      "views": 50,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -2320,7 +2565,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 62,
+      "views": 64,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "FrozenFried",
@@ -2381,7 +2626,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 179,
+      "views": 183,
       "like_count": 14,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2458,7 +2703,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 55,
+      "views": 61,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "hcgamez",
@@ -2536,7 +2781,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 73,
+      "views": 76,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Snip_Nineteen",
@@ -2607,7 +2852,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 76,
+      "views": 79,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "cat_dinosaur",
@@ -2673,7 +2918,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 112,
+      "views": 118,
       "like_count": 9,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -2758,7 +3003,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 315,
+      "views": 324,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -2840,7 +3085,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 451,
+      "views": 454,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "wide-context",
@@ -2918,7 +3163,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 91,
+      "views": 93,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "lighthare",
@@ -2988,7 +3233,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 139,
+      "views": 142,
       "like_count": 6,
       "has_summary": false,
       "last_poster_username": "PeanutRoll",
@@ -3058,7 +3303,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 44,
+      "views": 46,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "vera_c",
@@ -3117,7 +3362,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1808,
+      "views": 1811,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "timkrief",
@@ -3190,7 +3435,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 105,
+      "views": 117,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "duckfuck",
@@ -3246,7 +3491,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 202,
+      "views": 203,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "alex_may",
@@ -3324,7 +3569,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 83,
+      "views": 89,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "tibaverus",
@@ -3392,7 +3637,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 40,
+      "views": 42,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "eddie",
@@ -3448,7 +3693,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 119,
+      "views": 123,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "hcgamez",
@@ -3523,7 +3768,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 195,
+      "views": 200,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3591,7 +3836,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 60,
+      "views": 64,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "ansihex",
@@ -3671,7 +3916,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 511,
+      "views": 520,
       "like_count": 10,
       "has_summary": false,
       "last_poster_username": "Claude_Slowness",
@@ -3753,7 +3998,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 148,
+      "views": 149,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "Fullmetal_Phys",
@@ -3821,7 +4066,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 113,
+      "views": 118,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "skb74",
@@ -3894,7 +4139,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 97,
+      "views": 108,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "Felix3",
@@ -3979,7 +4224,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 530,
+      "views": 535,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -4064,7 +4309,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 63,
+      "views": 65,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -4181,7 +4426,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 123,
+      "views": 126,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "FrozenFried",
@@ -4266,7 +4511,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 52,
+      "views": 55,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -4334,7 +4579,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 72,
+      "views": 74,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "rainerdeyke",
@@ -4478,7 +4723,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 143,
+      "views": 146,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "ansihex",
@@ -4548,7 +4793,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 70,
+      "views": 71,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4621,7 +4866,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 50,
+      "views": 52,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -4677,7 +4922,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 122,
+      "views": 124,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "livelock",
@@ -4745,7 +4990,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 58,
+      "views": 60,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "ivory_dev_2505",
@@ -4806,7 +5051,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 67,
+      "views": 68,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "creature985",
@@ -4867,7 +5112,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 53,
+      "views": 54,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "aspaceworm",
@@ -4940,7 +5185,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 194,
+      "views": 199,
       "like_count": 9,
       "has_summary": false,
       "last_poster_username": "landru729",
@@ -5032,7 +5277,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 71,
+      "views": 72,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "static_conection_stu",
@@ -5103,7 +5348,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 54,
+      "views": 55,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Aristobulus",
@@ -5216,7 +5461,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 123,
+      "views": 124,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "flamenco687",
@@ -5421,7 +5666,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 71,
+      "views": 72,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "damny12",
@@ -5487,7 +5732,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 113,
+      "views": 116,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "oenc",
@@ -5567,7 +5812,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 50,
+      "views": 51,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -5633,7 +5878,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 116,
+      "views": 117,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -5843,7 +6088,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 106,
+      "views": 109,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "Vachivenza",
@@ -5979,7 +6224,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 90,
+      "views": 91,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Taryn",
@@ -6040,7 +6285,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 64,
+      "views": 66,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "random5",
@@ -6103,7 +6348,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 87,
+      "views": 89,
       "like_count": 10,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -6510,7 +6755,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 115,
+      "views": 116,
       "like_count": 6,
       "has_summary": false,
       "last_poster_username": "So_U_Rav",
@@ -6644,7 +6889,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 159,
+      "views": 162,
       "like_count": 10,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -6945,7 +7190,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 124,
+      "views": 125,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "schnorg",
@@ -7079,7 +7324,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 58,
+      "views": 59,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "Silver-Wolves-Games",
@@ -7230,7 +7475,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 49,
+      "views": 50,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -7291,7 +7536,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 81,
+      "views": 83,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "World_Walker",
@@ -7413,7 +7658,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 83,
+      "views": 86,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "baba",
@@ -7469,7 +7714,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 462,
+      "views": 463,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "Basic",
@@ -7539,7 +7784,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 31,
+      "views": 32,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "griffinjjohnson5040",
@@ -7593,7 +7838,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 135,
+      "views": 136,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "schnorg",
@@ -7746,7 +7991,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 88,
+      "views": 89,
       "like_count": 5,
       "has_summary": false,
       "last_poster_username": "poppnfr3shh",
@@ -7891,7 +8136,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 162,
+      "views": 164,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "wide-context",
@@ -8046,7 +8291,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 114,
+      "views": 116,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "hcgamez",
@@ -8078,221 +8323,7 @@
           "flair_group_id": null
         }
       ]
-    },
-    {
-      "fancy_title": "Hiding a node per a related Int variable",
-      "id": 147863,
-      "title": "Hiding a node per a related Int variable",
-      "slug": "hiding-a-node-per-a-related-int-variable",
-      "posts_count": 6,
-      "reply_count": 3,
-      "highest_post_number": 6,
-      "image_url": null,
-      "created_at": "2026-11-29T00:42:25.114Z",
-      "last_posted_at": "2026-11-29T18:29:43.849Z",
-      "bumped": true,
-      "bumped_at": "2026-11-29T18:29:43.849Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        },
-        {
-          "id": 21,
-          "name": "game",
-          "slug": "game"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 83,
-      "like_count": 1,
-      "has_summary": false,
-      "last_poster_username": "drjames5",
-      "category_id": 6,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": true,
-      "posters": [
-        {
-          "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 51593,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster, Accepted Answer",
-          "user_id": 11904,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 55576,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Animation pipeline from krita to godot",
-      "id": 147621,
-      "title": "Animation pipeline from krita to godot",
-      "slug": "animation-pipeline-from-krita-to-godot",
-      "posts_count": 7,
-      "reply_count": 4,
-      "highest_post_number": 7,
-      "image_url": null,
-      "created_at": "2026-11-22T07:44:05.947Z",
-      "last_posted_at": "2026-11-29T05:34:07.769Z",
-      "bumped": true,
-      "bumped_at": "2026-11-29T05:34:07.769Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 19,
-          "name": "2d",
-          "slug": "2d"
-        },
-        {
-          "id": 61,
-          "name": "animation",
-          "slug": "animation"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 178,
-      "like_count": 6,
-      "has_summary": false,
-      "last_poster_username": "shashwat",
-      "category_id": 11,
-      "op_like_count": 1,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": false,
-      "posters": [
-        {
-          "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 38340,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 21837,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 2982,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": 39322,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
-    },
-    {
-      "fancy_title": "Subclass variable type narrowing",
-      "id": 147857,
-      "title": "Subclass variable type narrowing",
-      "slug": "subclass-variable-type-narrowing",
-      "posts_count": 3,
-      "reply_count": 1,
-      "highest_post_number": 3,
-      "image_url": null,
-      "created_at": "2026-11-28T17:41:49.363Z",
-      "last_posted_at": "2026-11-29T02:36:39.515Z",
-      "bumped": true,
-      "bumped_at": "2026-11-29T02:36:39.515Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": false,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 94,
-      "like_count": 2,
-      "has_summary": false,
-      "last_poster_username": "wide-context",
-      "category_id": 6,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": true,
-      "posters": [
-        {
-          "extras": "latest",
-          "description": "Original Poster, Most Recent Poster",
-          "user_id": 41568,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster, Accepted Answer",
-          "user_id": 1696,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
     }
   ],
-  "updated_at": "2026-12-07T01:32:25.549Z"
+  "updated_at": "2026-12-07T10:38:35.719Z"
 }
