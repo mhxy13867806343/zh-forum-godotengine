@@ -162,8 +162,8 @@
         "icon": null,
         "emoji": null,
         "slug": "help",
-        "topic_count": 19743,
-        "post_count": 96254,
+        "topic_count": 19748,
+        "post_count": 96302,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
         "description_text": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -200,11 +200,11 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 10,
+        "topics_day": 11,
         "topics_week": 80,
-        "topics_month": 308,
-        "topics_year": 6366,
-        "topics_all_time": 32478,
+        "topics_month": 309,
+        "topics_year": 6352,
+        "topics_all_time": 32483,
         "subcategory_ids": [
           11,
           13,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "&ldquo;Error: Signal &lsquo;signal name&rsquo; is already connected to given callable &lsquo;callable function&rsquo;&rdquo; on a Callable function but not a Lambda Function",
-            "id": 148234,
-            "title": "\"Error: Signal 'signal name' is already connected to given callable 'callable function'\" on a Callable function but not a Lambda Function",
-            "slug": "error-signal-signal-name-is-already-connected-to-given-callable-callable-function-on-a-callable-function-but-not-a-lambda-function",
-            "posts_count": 5,
-            "reply_count": 3,
-            "highest_post_number": 5,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/6/0/60209fdaa4a905808ab00c30d1ec9e901f85e56b_2_1024x576.png",
-            "created_at": "2026-12-07T23:05:59.241Z",
-            "last_posted_at": "2026-12-08T00:09:16.062Z",
+            "fancy_title": ".get_script() returns null for custom type scripts",
+            "id": 148259,
+            "title": ".get_script() returns null for custom type scripts",
+            "slug": "get-script-returns-null-for-custom-type-scripts",
+            "posts_count": 1,
+            "reply_count": 0,
+            "highest_post_number": 1,
+            "image_url": "https://forum.godotengine.org/uploads/default/original/3X/2/3/23103918f2f204eba00ea1c9c2813cda1cae08eb.png",
+            "created_at": "2026-12-08T12:26:43.218Z",
+            "last_posted_at": "2026-12-08T12:26:43.276Z",
             "bumped": true,
-            "bumped_at": "2026-12-08T00:09:16.062Z",
+            "bumped_at": "2026-12-08T12:26:43.276Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -305,12 +305,12 @@
             "archived": false,
             "bookmarked": null,
             "liked": null,
-            "has_accepted_answer": true,
+            "has_accepted_answer": false,
             "last_poster": {
-              "id": 49382,
-              "username": "Racer911-1",
-              "name": "",
-              "avatar_template": "/user_avatar/forum.godotengine.org/racer911-1/{size}/75869_2.png"
+              "id": 51139,
+              "username": "Vachivenza",
+              "name": "Vachivenza",
+              "avatar_template": "/user_avatar/forum.godotengine.org/vachivenza/{size}/78971_2.png"
             }
           }
         ]
@@ -362,9 +362,9 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 5,
-        "topics_week": 21,
-        "topics_month": 63,
+        "topics_day": 0,
+        "topics_week": 20,
+        "topics_month": 60,
         "topics_year": 714,
         "topics_all_time": 1417,
         "subcategory_ids": [
@@ -377,6 +377,36 @@
         "uploaded_background": null,
         "uploaded_background_dark": null,
         "topics": [
+          {
+            "fancy_title": "PiN the Guardian Spirit - Action 2D Platformer [Wishlist/Try the demo on Steam!]",
+            "id": 115478,
+            "title": "PiN the Guardian Spirit - Action 2D Platformer [Wishlist/Try the demo on Steam!]",
+            "slug": "pin-the-guardian-spirit-action-2d-platformer-wishlist-try-the-demo-on-steam",
+            "posts_count": 466,
+            "reply_count": 396,
+            "highest_post_number": 471,
+            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/9/f/9f869d23410813ac13816865a00285555b3595c6_2_767x1024.jpeg",
+            "created_at": "2025-07-07T17:49:58.630Z",
+            "last_posted_at": "2026-12-08T12:08:00.676Z",
+            "bumped": true,
+            "bumped_at": "2026-12-08T12:08:00.676Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 52316,
+              "username": "Nutaolm",
+              "name": "",
+              "avatar_template": "/user_avatar/forum.godotengine.org/nutaolm/{size}/87841_2.png"
+            }
+          },
           {
             "fancy_title": "Shipped a Two-Player Mahjong Game in Godot – v0.2.0: A Journey Through Chinese Mythology",
             "id": 144006,
@@ -436,36 +466,6 @@
               "name": "Volker Wegner",
               "avatar_template": "/user_avatar/forum.godotengine.org/captain7/{size}/85054_2.png"
             }
-          },
-          {
-            "fancy_title": "PiN the Guardian Spirit - Action 2D Platformer [Wishlist/Try the demo on Steam!]",
-            "id": 115478,
-            "title": "PiN the Guardian Spirit - Action 2D Platformer [Wishlist/Try the demo on Steam!]",
-            "slug": "pin-the-guardian-spirit-action-2d-platformer-wishlist-try-the-demo-on-steam",
-            "posts_count": 464,
-            "reply_count": 395,
-            "highest_post_number": 469,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/9/f/9f869d23410813ac13816865a00285555b3595c6_2_767x1024.jpeg",
-            "created_at": "2025-07-07T17:49:58.630Z",
-            "last_posted_at": "2026-12-07T18:15:06.213Z",
-            "bumped": true,
-            "bumped_at": "2026-12-07T18:15:06.213Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 16994,
-              "username": "gentlemanhal",
-              "name": "Christopher",
-              "avatar_template": "/user_avatar/forum.godotengine.org/gentlemanhal/{size}/25083_2.png"
-            }
           }
         ]
       },
@@ -516,10 +516,10 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 2,
-        "topics_week": 9,
+        "topics_day": 0,
+        "topics_week": 8,
         "topics_month": 55,
-        "topics_year": 433,
+        "topics_year": 432,
         "topics_all_time": 864,
         "subcategory_ids": [
           20,
@@ -634,7 +634,7 @@
         "emoji": null,
         "slug": "general",
         "topic_count": 1212,
-        "post_count": 12686,
+        "post_count": 12665,
         "position": 20,
         "description": "<p>Create topics here that don’t fit into any other existing category.</p>",
         "description_text": "Create topics here that don’t fit into any other existing category.",
@@ -671,10 +671,10 @@
           "enable_topic_voting": null,
           "has_chat_enabled": true
         },
-        "topics_day": 3,
-        "topics_week": 9,
-        "topics_month": 36,
-        "topics_year": 519,
+        "topics_day": 0,
+        "topics_week": 6,
+        "topics_month": 33,
+        "topics_year": 517,
         "topics_all_time": 1234,
         "subcategory_ids": [
           29,
@@ -722,14 +722,14 @@
             "id": 147467,
             "title": "What do you think about the recent sponsorship of ManusAI in Godot development fund?",
             "slug": "what-do-you-think-about-the-recent-sponsorship-of-manusai-in-godot-development-fund",
-            "posts_count": 213,
-            "reply_count": 182,
-            "highest_post_number": 217,
+            "posts_count": 231,
+            "reply_count": 200,
+            "highest_post_number": 235,
             "image_url": null,
             "created_at": "2026-11-18T08:40:59.296Z",
-            "last_posted_at": "2026-12-07T23:04:29.896Z",
+            "last_posted_at": "2026-12-08T12:28:32.657Z",
             "bumped": true,
-            "bumped_at": "2026-12-07T23:04:29.896Z",
+            "bumped_at": "2026-12-08T12:28:32.657Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -741,10 +741,10 @@
             "liked": null,
             "has_accepted_answer": false,
             "last_poster": {
-              "id": 39322,
-              "username": "normalized",
-              "name": "",
-              "avatar_template": "/user_avatar/forum.godotengine.org/normalized/{size}/58558_2.png"
+              "id": 4866,
+              "username": "OriginalBadBoy",
+              "name": "Richard Savage",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/o/85f322/{size}.png"
             }
           },
           {
@@ -752,14 +752,14 @@
             "id": 147836,
             "title": "LLMs aren't faster for coding - here's some results",
             "slug": "llms-arent-faster-for-coding-heres-some-results",
-            "posts_count": 150,
-            "reply_count": 122,
-            "highest_post_number": 150,
+            "posts_count": 153,
+            "reply_count": 125,
+            "highest_post_number": 153,
             "image_url": "https://forum.godotengine.org/uploads/default/original/3X/c/e/ceb4a905e6873a0b94f070a0b0df50efd15f6c1f.png",
             "created_at": "2026-11-27T17:19:25.995Z",
-            "last_posted_at": "2026-12-07T19:51:37.454Z",
+            "last_posted_at": "2026-12-08T09:04:48.615Z",
             "bumped": true,
-            "bumped_at": "2026-12-07T19:51:37.454Z",
+            "bumped_at": "2026-12-08T08:08:25.712Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -771,10 +771,10 @@
             "liked": null,
             "has_accepted_answer": false,
             "last_poster": {
-              "id": 48627,
-              "username": "NOTIdealDev",
-              "name": "NOTIdealDev",
-              "avatar_template": "/user_avatar/forum.godotengine.org/notidealdev/{size}/76501_2.png"
+              "id": 56271,
+              "username": "Cheese_Grinder",
+              "name": "",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/c/fbc32d/{size}.png"
             }
           }
         ]
@@ -827,7 +827,7 @@
           "empty_box_on_unsolved": "false"
         },
         "topics_day": 0,
-        "topics_week": 2,
+        "topics_week": 1,
         "topics_month": 3,
         "topics_year": 31,
         "topics_all_time": 167,
