@@ -27,7 +27,7 @@
       "liked": null,
       "tags": [],
       "tags_descriptions": {},
-      "views": 586,
+      "views": 587,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "xiuzhu",
@@ -48,6 +48,79 @@
           "extras": "latest",
           "description": "Most Recent Poster",
           "user_id": 33181,
+          "primary_group_id": null,
+          "flair_group_id": null
+        }
+      ]
+    },
+    {
+      "fancy_title": "How to create object masks to use in Compositor Effects",
+      "id": 69998,
+      "title": "How to create object masks to use in Compositor Effects",
+      "slug": "how-to-create-object-masks-to-use-in-compositor-effects",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": "https://forum.godotengine.org/uploads/default/original/3X/6/2/6280a000d22a62130160847b65ffe73e13eb38aa.jpeg",
+      "created_at": "2024-07-03T16:46:07.813Z",
+      "last_posted_at": "2026-12-13T19:38:06.219Z",
+      "bumped": true,
+      "bumped_at": "2026-12-13T19:38:06.219Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 8,
+          "name": "godot-4",
+          "slug": "godot-4"
+        },
+        {
+          "id": 34,
+          "name": "gd-shader",
+          "slug": "gd-shader"
+        },
+        {
+          "id": 39,
+          "name": "vfx",
+          "slug": "vfx"
+        }
+      ],
+      "tags_descriptions": {},
+      "views": 513,
+      "like_count": 2,
+      "has_summary": false,
+      "last_poster_username": "theghostronaut",
+      "category_id": 10,
+      "op_like_count": 2,
+      "pinned_globally": false,
+      "featured_link": null,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user_id": 17060,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": 17222,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user_id": 56199,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -88,7 +161,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 233,
+      "views": 236,
       "like_count": 16,
       "has_summary": false,
       "last_poster_username": "SSB",
@@ -175,7 +248,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 59,
+      "views": 61,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -487,7 +560,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 56,
+      "views": 57,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -548,7 +621,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 209,
+      "views": 213,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -823,7 +896,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 752,
+      "views": 753,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "theghostronaut",
@@ -1110,7 +1183,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 76,
+      "views": 77,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Spykra",
@@ -1247,7 +1320,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 142,
+      "views": 145,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "theunexceptional",
@@ -1449,7 +1522,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 127,
+      "views": 128,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -1519,7 +1592,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 215,
+      "views": 216,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -1592,7 +1665,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 246,
+      "views": 248,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "dino460",
@@ -1836,7 +1909,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 131,
+      "views": 134,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "acarx",
@@ -2028,7 +2101,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 451,
+      "views": 453,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "averagestardust",
@@ -2089,7 +2162,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 62,
+      "views": 63,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "clammer",
@@ -2143,7 +2216,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 4731,
+      "views": 4736,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "nathan.nhu",
@@ -2218,7 +2291,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 605,
+      "views": 610,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2293,7 +2366,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 96,
+      "views": 98,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "TheLivingTree",
@@ -2352,7 +2425,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 161,
+      "views": 164,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Phoenix_Schmitt",
@@ -2432,7 +2505,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 133,
+      "views": 135,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "inkharbor",
@@ -2500,7 +2573,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 205,
+      "views": 206,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -2556,7 +2629,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 113,
+      "views": 117,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2622,7 +2695,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1376,
+      "views": 1379,
       "like_count": 6,
       "has_summary": false,
       "last_poster_username": "Yora",
@@ -2704,7 +2777,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 198,
+      "views": 202,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "johntator",
@@ -2767,7 +2840,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 346,
+      "views": 350,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "Calinou",
@@ -2835,7 +2908,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 113,
+      "views": 114,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "emm_aube",
@@ -2906,7 +2979,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 201,
+      "views": 203,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Lillmyren",
@@ -2967,7 +3040,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 104,
+      "views": 106,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3035,7 +3108,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 59,
+      "views": 61,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "meluwudy",
@@ -3094,7 +3167,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 815,
+      "views": 819,
       "like_count": 24,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3162,7 +3235,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 209,
+      "views": 212,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -3252,7 +3325,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 155,
+      "views": 157,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "BadAndMad",
@@ -3306,7 +3379,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 153,
+      "views": 156,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "DecDDM",
@@ -3389,7 +3462,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 334,
+      "views": 338,
       "like_count": 8,
       "has_summary": false,
       "last_poster_username": "vissca",
@@ -3459,7 +3532,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 77,
+      "views": 79,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "SomeRandomFinn",
@@ -3518,7 +3591,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 184,
+      "views": 185,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -3591,7 +3664,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 62,
+      "views": 63,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "gobbomaniac",
@@ -3645,7 +3718,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 259,
+      "views": 262,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "darxkl05",
@@ -3725,7 +3798,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 345,
+      "views": 350,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3805,7 +3878,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 194,
+      "views": 195,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -3871,7 +3944,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 433,
+      "views": 434,
       "like_count": 9,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -3944,7 +4017,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 294,
+      "views": 295,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4142,7 +4215,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 195,
+      "views": 197,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Hexadotz",
@@ -4429,7 +4502,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 265,
+      "views": 268,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4497,7 +4570,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 363,
+      "views": 366,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "cloudsenjoyer",
@@ -4636,7 +4709,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 64,
+      "views": 66,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "unfa",
@@ -4766,7 +4839,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 2217,
+      "views": 2222,
       "like_count": 75,
       "has_summary": true,
       "last_poster_username": "normalized",
@@ -4848,7 +4921,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 608,
+      "views": 611,
       "like_count": 10,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4923,7 +4996,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 169,
+      "views": 171,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "BalaDeSilver",
@@ -4991,7 +5064,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 569,
+      "views": 578,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "strobe_deserving369",
@@ -5083,7 +5156,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 280,
+      "views": 282,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "MaeveKaori",
@@ -5226,7 +5299,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 225,
+      "views": 236,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "anon11910899",
@@ -5306,7 +5379,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1032,
+      "views": 1047,
       "like_count": 6,
       "has_summary": true,
       "last_poster_username": "normalized",
@@ -5442,7 +5515,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 198,
+      "views": 201,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -5576,7 +5649,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1657,
+      "views": 1660,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "ryan_velthuijzen",
@@ -5731,7 +5804,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 146,
+      "views": 147,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "wayfarercodes",
@@ -5792,7 +5865,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 109,
+      "views": 110,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Casult",
@@ -5865,7 +5938,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 2127,
+      "views": 2156,
       "like_count": 39,
       "has_summary": true,
       "last_poster_username": "anon11910899",
@@ -6006,7 +6079,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 81,
+      "views": 82,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "danndamann",
@@ -6128,7 +6201,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 141,
+      "views": 143,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Sami",
@@ -6255,7 +6328,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 286,
+      "views": 287,
       "like_count": 8,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -6328,7 +6401,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 162,
+      "views": 165,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Constellado",
@@ -6391,7 +6464,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 152,
+      "views": 153,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "Calinou",
@@ -6605,7 +6678,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 384,
+      "views": 386,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -6685,7 +6758,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 142,
+      "views": 144,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "bonwottle",
@@ -6748,7 +6821,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 309,
+      "views": 310,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "fuwan722",
@@ -6826,7 +6899,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 342,
+      "views": 345,
       "like_count": 9,
       "has_summary": false,
       "last_poster_username": "pentaria",
@@ -6896,7 +6969,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 341,
+      "views": 342,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "qweeqkk",
@@ -7033,7 +7106,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 729,
+      "views": 732,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "anon11910899",
@@ -7103,7 +7176,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 160,
+      "views": 162,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "no1idle",
@@ -7218,7 +7291,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 513,
+      "views": 514,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "LEO_CAF",
@@ -7335,7 +7408,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 137,
+      "views": 139,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "mrcdk",
@@ -7473,7 +7546,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 108,
+      "views": 109,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "luqtas",
@@ -7673,7 +7746,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1681,
+      "views": 1682,
       "like_count": 2,
       "has_summary": false,
       "last_poster_username": "momo9760",
@@ -7746,7 +7819,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 220,
+      "views": 224,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Ethos",
@@ -7878,7 +7951,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 1232,
+      "views": 1234,
       "like_count": 7,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -7951,7 +8024,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 424,
+      "views": 425,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "normalized",
@@ -8080,7 +8153,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 109,
+      "views": 110,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Guarapicci",
@@ -8105,87 +8178,7 @@
           "flair_group_id": null
         }
       ]
-    },
-    {
-      "fancy_title": "How to access SubViewport in Compositor?",
-      "id": 139987,
-      "title": "How to access SubViewport in Compositor?",
-      "slug": "how-to-access-subviewport-in-compositor",
-      "posts_count": 18,
-      "reply_count": 11,
-      "highest_post_number": 18,
-      "image_url": null,
-      "created_at": "2026-06-11T06:50:54.420Z",
-      "last_posted_at": "2026-06-16T04:54:35.726Z",
-      "bumped": true,
-      "bumped_at": "2026-06-16T04:54:35.726Z",
-      "archetype": "regular",
-      "unseen": false,
-      "pinned": false,
-      "unpinned": null,
-      "visible": true,
-      "closed": true,
-      "archived": false,
-      "bookmarked": null,
-      "liked": null,
-      "tags": [
-        {
-          "id": 8,
-          "name": "godot-4",
-          "slug": "godot-4"
-        },
-        {
-          "id": 13,
-          "name": "gdscript",
-          "slug": "gdscript"
-        },
-        {
-          "id": 70,
-          "name": "graphics",
-          "slug": "graphics"
-        }
-      ],
-      "tags_descriptions": {},
-      "views": 532,
-      "like_count": 9,
-      "has_summary": false,
-      "last_poster_username": "normalized",
-      "category_id": 10,
-      "op_like_count": 0,
-      "pinned_globally": false,
-      "featured_link": null,
-      "has_accepted_answer": true,
-      "posters": [
-        {
-          "extras": null,
-          "description": "Original Poster",
-          "user_id": 49932,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": "latest",
-          "description": "Most Recent Poster, Accepted Answer",
-          "user_id": 39322,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Frequent Poster",
-          "user_id": 2982,
-          "primary_group_id": null,
-          "flair_group_id": null
-        },
-        {
-          "extras": null,
-          "description": "Recent Poster",
-          "user_id": -1,
-          "primary_group_id": null,
-          "flair_group_id": null
-        }
-      ]
     }
   ],
-  "updated_at": "2026-12-13T09:20:19.274Z"
+  "updated_at": "2026-12-14T16:28:43.728Z"
 }
