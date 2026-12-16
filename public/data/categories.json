@@ -162,7 +162,7 @@
         "icon": null,
         "emoji": null,
         "slug": "help",
-        "topic_count": 19818,
+        "topic_count": 19825,
         "post_count": 96693,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -204,7 +204,7 @@
         "topics_week": 88,
         "topics_month": 320,
         "topics_year": 6278,
-        "topics_all_time": 32584,
+        "topics_all_time": 32594,
         "subcategory_ids": [
           11,
           13,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "Can&rsquo;t get an Array to treat nodes as instances",
-            "id": 148581,
-            "title": "Can't get an Array to treat nodes as instances",
-            "slug": "cant-get-an-array-to-treat-nodes-as-instances",
-            "posts_count": 5,
-            "reply_count": 2,
-            "highest_post_number": 5,
+            "fancy_title": "Encrypted export fails to launch",
+            "id": 148652,
+            "title": "Encrypted export fails to launch",
+            "slug": "encrypted-export-fails-to-launch",
+            "posts_count": 12,
+            "reply_count": 9,
+            "highest_post_number": 12,
             "image_url": null,
-            "created_at": "2026-12-15T00:21:29.899Z",
-            "last_posted_at": "2026-12-15T22:14:40.311Z",
+            "created_at": "2026-12-16T14:11:34.009Z",
+            "last_posted_at": "2026-12-16T18:25:08.769Z",
             "bumped": true,
-            "bumped_at": "2026-12-15T22:14:40.311Z",
+            "bumped_at": "2026-12-16T18:25:08.769Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -307,10 +307,10 @@
             "liked": null,
             "has_accepted_answer": false,
             "last_poster": {
-              "id": 39322,
-              "username": "normalized",
+              "id": 35531,
+              "username": "corporal15",
               "name": "",
-              "avatar_template": "/user_avatar/forum.godotengine.org/normalized/{size}/58558_2.png"
+              "avatar_template": "/letter_avatar_proxy/v4/letter/c/5f9b8f/{size}.png"
             }
           }
         ]
@@ -378,6 +378,36 @@
         "uploaded_background_dark": null,
         "topics": [
           {
+            "fancy_title": "Cursed Caverns - Multiplayer dungeon party",
+            "id": 147500,
+            "title": "Cursed Caverns - Multiplayer dungeon party",
+            "slug": "cursed-caverns-multiplayer-dungeon-party",
+            "posts_count": 7,
+            "reply_count": 4,
+            "highest_post_number": 7,
+            "image_url": "https://forum.godotengine.org/uploads/default/original/3X/5/d/5d2894e2d9f6807260f52e0c34f962805c1d62aa.png",
+            "created_at": "2026-11-18T22:48:28.929Z",
+            "last_posted_at": "2026-12-16T11:24:25.480Z",
+            "bumped": true,
+            "bumped_at": "2026-12-16T11:24:25.480Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 1169,
+              "username": "elementbound",
+              "name": "",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/e/a9adbd/{size}.png"
+            }
+          },
+          {
             "fancy_title": "UNDERGROUND - 1986 bunker survival RPG (Godot 4, free demo)",
             "id": 148631,
             "title": "UNDERGROUND - 1986 bunker survival RPG (Godot 4, free demo)",
@@ -435,36 +465,6 @@
               "username": "Nutaolm",
               "name": "",
               "avatar_template": "/user_avatar/forum.godotengine.org/nutaolm/{size}/87841_2.png"
-            }
-          },
-          {
-            "fancy_title": "[Devlog] Vesper Zero – Finally making the arcade game I&rsquo;ve always dreamed of",
-            "id": 148548,
-            "title": "[Devlog] Vesper Zero – Finally making the arcade game I've always dreamed of",
-            "slug": "devlog-vesper-zero-finally-making-the-arcade-game-ive-always-dreamed-of",
-            "posts_count": 10,
-            "reply_count": 7,
-            "highest_post_number": 11,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/8/f/8f075acbd9f1e13e2996f8bc52013476d1c464d4_2_1024x576.jpeg",
-            "created_at": "2026-12-14T12:42:36.422Z",
-            "last_posted_at": "2026-12-15T18:10:27.202Z",
-            "bumped": true,
-            "bumped_at": "2026-12-15T18:10:27.202Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 56520,
-              "username": "VoidEssy",
-              "name": "VoidEssy",
-              "avatar_template": "/user_avatar/forum.godotengine.org/voidessy/{size}/87045_2.png"
             }
           }
         ]
