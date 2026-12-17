@@ -162,8 +162,8 @@
         "icon": null,
         "emoji": null,
         "slug": "help",
-        "topic_count": 19830,
-        "post_count": 96693,
+        "topic_count": 19833,
+        "post_count": 96783,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
         "description_text": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -200,11 +200,11 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 9,
-        "topics_week": 88,
-        "topics_month": 320,
+        "topics_day": 20,
+        "topics_week": 90,
+        "topics_month": 333,
         "topics_year": 6278,
-        "topics_all_time": 32602,
+        "topics_all_time": 32605,
         "subcategory_ids": [
           11,
           13,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "Is it possible to change the UI scale of a game project in godot?",
-            "id": 148674,
-            "title": "Is it possible to change the UI scale of a game project in godot?",
-            "slug": "is-it-possible-to-change-the-ui-scale-of-a-game-project-in-godot",
-            "posts_count": 2,
-            "reply_count": 0,
-            "highest_post_number": 2,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/f/c/fcf87c5de8d3b2c3ec8387ed7b23359d585399a5_2_575x1024.jpeg",
-            "created_at": "2026-12-16T21:49:20.128Z",
-            "last_posted_at": "2026-12-17T00:29:28.300Z",
+            "fancy_title": "Issue with using .visible",
+            "id": 148683,
+            "title": "Issue with using .visible",
+            "slug": "issue-with-using-visible",
+            "posts_count": 7,
+            "reply_count": 5,
+            "highest_post_number": 7,
+            "image_url": null,
+            "created_at": "2026-12-17T05:46:23.286Z",
+            "last_posted_at": "2026-12-17T06:54:57.053Z",
             "bumped": true,
-            "bumped_at": "2026-12-17T00:29:28.300Z",
+            "bumped_at": "2026-12-17T06:54:57.053Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -305,12 +305,12 @@
             "archived": false,
             "bookmarked": null,
             "liked": null,
-            "has_accepted_answer": true,
+            "has_accepted_answer": false,
             "last_poster": {
-              "id": 18512,
-              "username": "BalaDeSilver",
+              "id": 56198,
+              "username": "shimi87",
               "name": "",
-              "avatar_template": "/user_avatar/forum.godotengine.org/baladesilver/{size}/27274_2.png"
+              "avatar_template": "/letter_avatar_proxy/v4/letter/s/4bbf92/{size}.png"
             }
           }
         ]
@@ -362,10 +362,10 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 2,
-        "topics_week": 20,
-        "topics_month": 70,
-        "topics_year": 730,
+        "topics_day": 1,
+        "topics_week": 19,
+        "topics_month": 63,
+        "topics_year": 728,
         "topics_all_time": 1440,
         "subcategory_ids": [
           15,
@@ -377,6 +377,36 @@
         "uploaded_background": null,
         "uploaded_background_dark": null,
         "topics": [
+          {
+            "fancy_title": "UNDERGROUND - 1986 bunker survival RPG (Godot 4, free demo)",
+            "id": 148631,
+            "title": "UNDERGROUND - 1986 bunker survival RPG (Godot 4, free demo)",
+            "slug": "underground-1986-bunker-survival-rpg-godot-4-free-demo",
+            "posts_count": 4,
+            "reply_count": 1,
+            "highest_post_number": 4,
+            "image_url": null,
+            "created_at": "2026-12-16T06:10:32.185Z",
+            "last_posted_at": "2026-12-17T07:21:46.004Z",
+            "bumped": true,
+            "bumped_at": "2026-12-17T07:21:46.004Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 55467,
+              "username": "KIMSONPL",
+              "name": "Jakub Netza",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/k/cdc98d/{size}.png"
+            }
+          },
           {
             "fancy_title": "GDNC: GDScript Native Compiler (GDExtension)",
             "id": 148183,
@@ -436,36 +466,6 @@
               "name": "Bob Muller",
               "avatar_template": "/user_avatar/forum.godotengine.org/spaghetticoder/{size}/75781_2.png"
             }
-          },
-          {
-            "fancy_title": "Cursed Caverns - Multiplayer dungeon party",
-            "id": 147500,
-            "title": "Cursed Caverns - Multiplayer dungeon party",
-            "slug": "cursed-caverns-multiplayer-dungeon-party",
-            "posts_count": 7,
-            "reply_count": 4,
-            "highest_post_number": 7,
-            "image_url": "https://forum.godotengine.org/uploads/default/original/3X/5/d/5d2894e2d9f6807260f52e0c34f962805c1d62aa.png",
-            "created_at": "2026-11-18T22:48:28.929Z",
-            "last_posted_at": "2026-12-16T11:24:25.480Z",
-            "bumped": true,
-            "bumped_at": "2026-12-16T11:24:25.480Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 1169,
-              "username": "elementbound",
-              "name": "",
-              "avatar_template": "/letter_avatar_proxy/v4/letter/e/a9adbd/{size}.png"
-            }
           }
         ]
       },
@@ -516,9 +516,9 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 4,
-        "topics_week": 12,
-        "topics_month": 55,
+        "topics_day": 0,
+        "topics_week": 9,
+        "topics_month": 54,
         "topics_year": 442,
         "topics_all_time": 878,
         "subcategory_ids": [
@@ -673,9 +673,9 @@
           "has_chat_enabled": true
         },
         "topics_day": 0,
-        "topics_week": 6,
-        "topics_month": 28,
-        "topics_year": 512,
+        "topics_week": 5,
+        "topics_month": 26,
+        "topics_year": 511,
         "topics_all_time": 1239,
         "subcategory_ids": [
           29,
