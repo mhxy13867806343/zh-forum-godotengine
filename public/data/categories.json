@@ -51,7 +51,7 @@
           "enable_topic_voting": null
         },
         "topics_day": 0,
-        "topics_week": 1,
+        "topics_week": 0,
         "topics_month": 7,
         "topics_year": 54,
         "topics_all_time": 181,
@@ -162,8 +162,8 @@
         "icon": null,
         "emoji": null,
         "slug": "help",
-        "topic_count": 19842,
-        "post_count": 96783,
+        "topic_count": 19843,
+        "post_count": 96858,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
         "description_text": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -200,11 +200,11 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 20,
-        "topics_week": 90,
-        "topics_month": 333,
-        "topics_year": 6278,
-        "topics_all_time": 32618,
+        "topics_day": 14,
+        "topics_week": 93,
+        "topics_month": 337,
+        "topics_year": 6271,
+        "topics_all_time": 32619,
         "subcategory_ids": [
           11,
           13,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "Separating presentation and simulation? Architecture advice!",
-            "id": 148785,
-            "title": "Separating presentation and simulation? Architecture advice!",
-            "slug": "separating-presentation-and-simulation-architecture-advice",
-            "posts_count": 2,
-            "reply_count": 0,
-            "highest_post_number": 2,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/e/2/e22fc8bec3ed38b5cddec6703a7cb37e45f326e5_2_1024x657.png",
-            "created_at": "2026-12-17T17:54:46.077Z",
-            "last_posted_at": "2026-12-17T23:38:07.708Z",
+            "fancy_title": "Card ability not working",
+            "id": 148479,
+            "title": "Card ability not working",
+            "slug": "card-ability-not-working",
+            "posts_count": 4,
+            "reply_count": 1,
+            "highest_post_number": 4,
+            "image_url": null,
+            "created_at": "2026-12-12T22:01:26.914Z",
+            "last_posted_at": "2026-12-18T02:55:48.042Z",
             "bumped": true,
-            "bumped_at": "2026-12-17T23:38:07.708Z",
+            "bumped_at": "2026-12-18T02:55:48.042Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -307,10 +307,10 @@
             "liked": null,
             "has_accepted_answer": false,
             "last_poster": {
-              "id": 41960,
-              "username": "marceleonidas",
-              "name": "",
-              "avatar_template": "/user_avatar/forum.godotengine.org/marceleonidas/{size}/62385_2.png"
+              "id": 41394,
+              "username": "Yuco135",
+              "name": "Yuco135",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/y/ea666f/{size}.png"
             }
           }
         ]
@@ -362,10 +362,10 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 1,
-        "topics_week": 19,
+        "topics_day": 3,
+        "topics_week": 14,
         "topics_month": 63,
-        "topics_year": 728,
+        "topics_year": 731,
         "topics_all_time": 1443,
         "subcategory_ids": [
           15,
@@ -377,6 +377,36 @@
         "uploaded_background": null,
         "uploaded_background_dark": null,
         "topics": [
+          {
+            "fancy_title": "Swell – a free water system for Godot 4.7.2+ (Some 4.8 features)",
+            "id": 146916,
+            "title": "Swell – a free water system for Godot 4.7.2+ (Some 4.8 features)",
+            "slug": "swell-a-free-water-system-for-godot-4-7-2-some-4-8-features",
+            "posts_count": 63,
+            "reply_count": 14,
+            "highest_post_number": 69,
+            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/7/1/7154fb1f2bc945a564637464e02bc0decc5b67c2_2_1024x577.jpeg",
+            "created_at": "2026-11-08T00:23:09.403Z",
+            "last_posted_at": "2026-12-18T07:23:22.232Z",
+            "bumped": true,
+            "bumped_at": "2026-12-18T07:23:22.232Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 6126,
+              "username": "lasse",
+              "name": "Lasse Edsvik",
+              "avatar_template": "/user_avatar/forum.godotengine.org/lasse/{size}/48845_2.png"
+            }
+          },
           {
             "fancy_title": "Shipped a Two-Player Mahjong Game in Godot – v0.2.0: A Journey Through Chinese Mythology",
             "id": 144006,
@@ -436,36 +466,6 @@
               "name": "Kie",
               "avatar_template": "/user_avatar/forum.godotengine.org/kielemon/{size}/75471_2.png"
             }
-          },
-          {
-            "fancy_title": "GRAVMOD - Modular 3D puppet / avatar mocap app I built in Godot 4 (Windows Closed Beta)",
-            "id": 148695,
-            "title": "GRAVMOD - Modular 3D puppet / avatar mocap app I built in Godot 4 (Windows Closed Beta)",
-            "slug": "gravmod-modular-3d-puppet-avatar-mocap-app-i-built-in-godot-4-windows-closed-beta",
-            "posts_count": 2,
-            "reply_count": 0,
-            "highest_post_number": 2,
-            "image_url": null,
-            "created_at": "2026-12-17T12:35:43.462Z",
-            "last_posted_at": "2026-12-17T13:55:09.522Z",
-            "bumped": true,
-            "bumped_at": "2026-12-17T13:55:09.522Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 57428,
-              "username": "gravmod",
-              "name": "GravmodDev",
-              "avatar_template": "/user_avatar/forum.godotengine.org/gravmod/{size}/88347_2.png"
-            }
           }
         ]
       },
@@ -517,10 +517,10 @@
           "enable_topic_voting": null
         },
         "topics_day": 0,
-        "topics_week": 9,
-        "topics_month": 54,
+        "topics_week": 8,
+        "topics_month": 51,
         "topics_year": 442,
-        "topics_all_time": 878,
+        "topics_all_time": 879,
         "subcategory_ids": [
           20,
           21,
@@ -532,6 +532,36 @@
         "uploaded_background": null,
         "uploaded_background_dark": null,
         "topics": [
+          {
+            "fancy_title": "40 Low-Poly Furniture Assets | Build Your Game World :house:",
+            "id": 148799,
+            "title": "40 Low-Poly Furniture Assets | Build Your Game World 🏠",
+            "slug": "40-low-poly-furniture-assets-build-your-game-world",
+            "posts_count": 1,
+            "reply_count": 0,
+            "highest_post_number": 1,
+            "image_url": "https://forum.godotengine.org/uploads/default/original/3X/4/b/4b0d57436ff88f69c2b7b43d3faba49a58a01daa.png",
+            "created_at": "2026-12-18T06:49:33.595Z",
+            "last_posted_at": "2026-12-18T06:49:33.637Z",
+            "bumped": true,
+            "bumped_at": "2026-12-18T06:49:33.637Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 54794,
+              "username": "FLIBIXILTM",
+              "name": "FLIBIXILTM ",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/f/50afbb/{size}.png"
+            }
+          },
           {
             "fancy_title": "Free CC BY 4.0 lofi music for Godot games — Purrple Cat (starting with Up All Night)",
             "id": 147133,
@@ -592,36 +622,6 @@
               "name": "Chorus",
               "avatar_template": "/letter_avatar_proxy/v4/letter/c/13edae/{size}.png"
             }
-          },
-          {
-            "fancy_title": "Townlife Market: town economy with supply and demand prices (4.7)",
-            "id": 148622,
-            "title": "Townlife Market: town economy with supply and demand prices (4.7)",
-            "slug": "townlife-market-town-economy-with-supply-and-demand-prices-4-7",
-            "posts_count": 1,
-            "reply_count": 0,
-            "highest_post_number": 1,
-            "image_url": null,
-            "created_at": "2026-12-15T22:22:02.692Z",
-            "last_posted_at": "2026-12-15T22:22:02.743Z",
-            "bumped": true,
-            "bumped_at": "2026-12-15T22:22:02.743Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 57076,
-              "username": "Chorus_Dev",
-              "name": "Chorus",
-              "avatar_template": "/letter_avatar_proxy/v4/letter/c/13edae/{size}.png"
-            }
           }
         ]
       },
@@ -635,7 +635,7 @@
         "emoji": null,
         "slug": "general",
         "topic_count": 1218,
-        "post_count": 12629,
+        "post_count": 12634,
         "position": 20,
         "description": "<p>Create topics here that don’t fit into any other existing category.</p>",
         "description_text": "Create topics here that don’t fit into any other existing category.",
@@ -672,10 +672,10 @@
           "enable_topic_voting": null,
           "has_chat_enabled": true
         },
-        "topics_day": 0,
-        "topics_week": 5,
+        "topics_day": 1,
+        "topics_week": 4,
         "topics_month": 26,
-        "topics_year": 511,
+        "topics_year": 512,
         "topics_all_time": 1240,
         "subcategory_ids": [
           29,
@@ -790,7 +790,7 @@
         "emoji": null,
         "slug": "forum-feedback",
         "topic_count": 169,
-        "post_count": 1068,
+        "post_count": 1070,
         "position": 22,
         "description": "Discussions about this forum, how it’s organized, how it works, and how we can improve it.",
         "description_text": "Discussions about this forum, how it’s organized, how it works, and how we can improve it.",
@@ -827,10 +827,10 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 0,
-        "topics_week": 1,
-        "topics_month": 3,
-        "topics_year": 31,
+        "topics_day": 1,
+        "topics_week": 2,
+        "topics_month": 4,
+        "topics_year": 32,
         "topics_all_time": 169,
         "subcategory_ids": [],
         "uploaded_logo": null,
