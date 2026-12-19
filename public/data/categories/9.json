@@ -142,7 +142,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 45,
+      "views": 46,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "mray",
@@ -549,7 +549,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 137,
+      "views": 138,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "schnorg",
@@ -1020,7 +1020,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 126,
+      "views": 127,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "hcgamez",
@@ -1180,7 +1180,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 168,
+      "views": 169,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "dbat",
@@ -1231,7 +1231,7 @@
       "pinned": false,
       "unpinned": null,
       "visible": true,
-      "closed": false,
+      "closed": true,
       "archived": false,
       "bookmarked": null,
       "liked": null,
@@ -1274,8 +1274,15 @@
         },
         {
           "extras": null,
-          "description": "Recent Poster",
+          "description": "Frequent Poster",
           "user_id": 1478,
+          "primary_group_id": null,
+          "flair_group_id": null
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user_id": -1,
           "primary_group_id": null,
           "flair_group_id": null
         }
@@ -1863,7 +1870,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 100,
+      "views": 101,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "athousandships",
@@ -2849,7 +2856,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 164,
+      "views": 165,
       "like_count": 3,
       "has_summary": false,
       "last_poster_username": "gertkeno",
@@ -2929,7 +2936,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 296,
+      "views": 297,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Matthew_Safari",
@@ -3910,7 +3917,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 209,
+      "views": 210,
       "like_count": 9,
       "has_summary": false,
       "last_poster_username": "weaselboy2",
@@ -4709,7 +4716,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 196,
+      "views": 197,
       "like_count": 4,
       "has_summary": false,
       "last_poster_username": "rewar",
@@ -5723,7 +5730,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 665,
+      "views": 666,
       "like_count": 24,
       "has_summary": false,
       "last_poster_username": "packid879",
@@ -6172,7 +6179,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 5297,
+      "views": 5298,
       "like_count": 11,
       "has_summary": false,
       "last_poster_username": "OriginalBadBoy",
@@ -6259,7 +6266,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 154,
+      "views": 156,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "IDK_LIZORD",
@@ -6327,7 +6334,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 464,
+      "views": 466,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Crepestrom",
@@ -7048,7 +7055,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 78,
+      "views": 79,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "PoisonIvy",
@@ -7529,7 +7536,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 401,
+      "views": 402,
       "like_count": 0,
       "has_summary": false,
       "last_poster_username": "Shin",
@@ -8224,7 +8231,7 @@
         }
       ],
       "tags_descriptions": {},
-      "views": 465,
+      "views": 466,
       "like_count": 1,
       "has_summary": false,
       "last_poster_username": "Astronopote",
@@ -8404,5 +8411,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T07:07:43.005Z"
+  "updated_at": "2026-12-19T13:40:43.479Z"
 }
