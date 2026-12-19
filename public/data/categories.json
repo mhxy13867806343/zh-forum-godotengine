@@ -162,7 +162,7 @@
         "icon": null,
         "emoji": null,
         "slug": "help",
-        "topic_count": 19843,
+        "topic_count": 19845,
         "post_count": 96858,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -204,7 +204,7 @@
         "topics_week": 93,
         "topics_month": 337,
         "topics_year": 6271,
-        "topics_all_time": 32621,
+        "topics_all_time": 32623,
         "subcategory_ids": [
           11,
           13,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "Rendering shader over cursor",
-            "id": 148813,
-            "title": "Rendering shader over cursor",
-            "slug": "rendering-shader-over-cursor",
-            "posts_count": 4,
-            "reply_count": 2,
-            "highest_post_number": 4,
+            "fancy_title": "How to detect which button was pressed",
+            "id": 148830,
+            "title": "How to detect which button was pressed",
+            "slug": "how-to-detect-which-button-was-pressed",
+            "posts_count": 2,
+            "reply_count": 0,
+            "highest_post_number": 2,
             "image_url": null,
-            "created_at": "2026-12-18T13:31:56.828Z",
-            "last_posted_at": "2026-12-18T19:11:44.007Z",
+            "created_at": "2026-12-18T22:56:35.815Z",
+            "last_posted_at": "2026-12-18T23:02:39.672Z",
             "bumped": true,
-            "bumped_at": "2026-12-18T19:11:44.007Z",
+            "bumped_at": "2026-12-18T23:02:39.672Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -305,12 +305,12 @@
             "archived": false,
             "bookmarked": null,
             "liked": null,
-            "has_accepted_answer": true,
+            "has_accepted_answer": false,
             "last_poster": {
-              "id": 55576,
-              "username": "ansihex",
-              "name": "why is the name in settings \"optional\" when on registration its mandatory? ",
-              "avatar_template": "/letter_avatar_proxy/v4/letter/a/2bfe46/{size}.png"
+              "id": 17842,
+              "username": "baba",
+              "name": "m k",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/b/a5b964/{size}.png"
             }
           }
         ]
@@ -378,6 +378,36 @@
         "uploaded_background_dark": null,
         "topics": [
           {
+            "fancy_title": "Retro 3D World Walkthrough",
+            "id": 148826,
+            "title": "Retro 3D World Walkthrough",
+            "slug": "retro-3d-world-walkthrough",
+            "posts_count": 1,
+            "reply_count": 0,
+            "highest_post_number": 1,
+            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/a/a/aae248fc6ded1a95ccada041a14d45b6f84e59ca_2_1023x575.jpeg",
+            "created_at": "2026-12-18T20:08:04.823Z",
+            "last_posted_at": "2026-12-18T20:08:04.876Z",
+            "bumped": true,
+            "bumped_at": "2026-12-18T20:08:04.876Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 25572,
+              "username": "axenteflorin24",
+              "name": "florin axente",
+              "avatar_template": "/user_avatar/forum.godotengine.org/axenteflorin24/{size}/88432_2.png"
+            }
+          },
+          {
             "fancy_title": "GDNC: GDScript Native Compiler (GDExtension)",
             "id": 148183,
             "title": "GDNC: GDScript Native Compiler (GDExtension)",
@@ -435,36 +465,6 @@
               "username": "Buine",
               "name": "Buine ",
               "avatar_template": "/user_avatar/forum.godotengine.org/buine/{size}/74438_2.png"
-            }
-          },
-          {
-            "fancy_title": "WOMBO! A deckbuilding horde survivor with roguelike elements",
-            "id": 115623,
-            "title": "WOMBO! A deckbuilding horde survivor with roguelike elements",
-            "slug": "wombo-a-deckbuilding-horde-survivor-with-roguelike-elements",
-            "posts_count": 475,
-            "reply_count": 304,
-            "highest_post_number": 482,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/6/2/62cbb3470534e5b98304cf70166ca9f8358895b4_2_1024x426.png",
-            "created_at": "2025-07-09T05:17:13.293Z",
-            "last_posted_at": "2026-12-18T16:27:47.797Z",
-            "bumped": true,
-            "bumped_at": "2026-12-18T16:27:47.797Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 33693,
-              "username": "ComicallyUnfunny",
-              "name": "ComicallyUnfunny",
-              "avatar_template": "/user_avatar/forum.godotengine.org/comicallyunfunny/{size}/58534_2.png"
             }
           }
         ]
