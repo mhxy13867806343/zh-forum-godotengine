@@ -52,7 +52,7 @@
         },
         "topics_day": 0,
         "topics_week": 0,
-        "topics_month": 7,
+        "topics_month": 6,
         "topics_year": 54,
         "topics_all_time": 181,
         "subcategory_ids": [],
@@ -163,7 +163,7 @@
         "emoji": null,
         "slug": "help",
         "topic_count": 19845,
-        "post_count": 96858,
+        "post_count": 96892,
         "position": 2,
         "description": "Ask your questions here! If possible, use one of the more specific subcategories.",
         "description_text": "Ask your questions here! If possible, use one of the more specific subcategories.",
@@ -200,10 +200,10 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 14,
-        "topics_week": 93,
-        "topics_month": 337,
-        "topics_year": 6271,
+        "topics_day": 10,
+        "topics_week": 87,
+        "topics_month": 329,
+        "topics_year": 6260,
         "topics_all_time": 32623,
         "subcategory_ids": [
           11,
@@ -284,18 +284,18 @@
             }
           },
           {
-            "fancy_title": "How to detect which button was pressed",
-            "id": 148830,
-            "title": "How to detect which button was pressed",
-            "slug": "how-to-detect-which-button-was-pressed",
-            "posts_count": 2,
-            "reply_count": 0,
-            "highest_post_number": 2,
+            "fancy_title": "Resource Enums being Overwritten",
+            "id": 148804,
+            "title": "Resource Enums being Overwritten",
+            "slug": "resource-enums-being-overwritten",
+            "posts_count": 5,
+            "reply_count": 1,
+            "highest_post_number": 5,
             "image_url": null,
-            "created_at": "2026-12-18T22:56:35.815Z",
-            "last_posted_at": "2026-12-18T23:02:39.672Z",
+            "created_at": "2026-12-18T11:06:09.417Z",
+            "last_posted_at": "2026-12-19T06:54:08.914Z",
             "bumped": true,
-            "bumped_at": "2026-12-18T23:02:39.672Z",
+            "bumped_at": "2026-12-19T06:54:08.914Z",
             "archetype": "regular",
             "unseen": false,
             "pinned": false,
@@ -307,10 +307,10 @@
             "liked": null,
             "has_accepted_answer": false,
             "last_poster": {
-              "id": 17842,
-              "username": "baba",
-              "name": "m k",
-              "avatar_template": "/letter_avatar_proxy/v4/letter/b/a5b964/{size}.png"
+              "id": 57505,
+              "username": "slushy222",
+              "name": "Taylor Sampson",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/s/49beb7/{size}.png"
             }
           }
         ]
@@ -362,10 +362,10 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 3,
+        "topics_day": 2,
         "topics_week": 14,
-        "topics_month": 63,
-        "topics_year": 731,
+        "topics_month": 62,
+        "topics_year": 732,
         "topics_all_time": 1445,
         "subcategory_ids": [
           15,
@@ -377,6 +377,36 @@
         "uploaded_background": null,
         "uploaded_background_dark": null,
         "topics": [
+          {
+            "fancy_title": "A game in which you can construct roads, especially with lane-scale design",
+            "id": 148155,
+            "title": "A game in which you can construct roads, especially with lane-scale design",
+            "slug": "a-game-in-which-you-can-construct-roads-especially-with-lane-scale-design",
+            "posts_count": 6,
+            "reply_count": 1,
+            "highest_post_number": 6,
+            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/9/a/9a575484e146938d4a59123a9335aa4a20620c92_2_1024x576.jpeg",
+            "created_at": "2026-12-06T10:40:37.329Z",
+            "last_posted_at": "2026-12-19T06:40:56.745Z",
+            "bumped": true,
+            "bumped_at": "2026-12-19T06:40:56.745Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 57034,
+              "username": "unac",
+              "name": "",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/u/77aa72/{size}.png"
+            }
+          },
           {
             "fancy_title": "Retro 3D World Walkthrough",
             "id": 148826,
@@ -436,36 +466,6 @@
               "name": "Leigh",
               "avatar_template": "/user_avatar/forum.godotengine.org/anomaleigh/{size}/87928_2.png"
             }
-          },
-          {
-            "fancy_title": "&ldquo;Chromatic Crisis&rdquo; - (Steam page up!) Solo Metroidvania",
-            "id": 138113,
-            "title": "\"Chromatic Crisis\" - (Steam page up!) Solo Metroidvania",
-            "slug": "chromatic-crisis-steam-page-up-solo-metroidvania",
-            "posts_count": 51,
-            "reply_count": 33,
-            "highest_post_number": 54,
-            "image_url": "https://forum.godotengine.org/uploads/default/optimized/3X/a/0/a0051681700a6ec99c79d4a19daf791ca1479588_2_1024x576.png",
-            "created_at": "2026-05-02T21:28:17.987Z",
-            "last_posted_at": "2026-12-18T16:28:31.841Z",
-            "bumped": true,
-            "bumped_at": "2026-12-18T16:28:31.841Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 48589,
-              "username": "Buine",
-              "name": "Buine ",
-              "avatar_template": "/user_avatar/forum.godotengine.org/buine/{size}/74438_2.png"
-            }
           }
         ]
       },
@@ -516,9 +516,9 @@
           "enable_shared_issues": null,
           "enable_topic_voting": null
         },
-        "topics_day": 0,
+        "topics_day": 1,
         "topics_week": 8,
-        "topics_month": 51,
+        "topics_month": 47,
         "topics_year": 442,
         "topics_all_time": 878,
         "subcategory_ids": [
@@ -672,9 +672,9 @@
           "enable_topic_voting": null,
           "has_chat_enabled": true
         },
-        "topics_day": 1,
-        "topics_week": 4,
-        "topics_month": 26,
+        "topics_day": 0,
+        "topics_week": 3,
+        "topics_month": 25,
         "topics_year": 512,
         "topics_all_time": 1240,
         "subcategory_ids": [
@@ -719,6 +719,36 @@
             }
           },
           {
+            "fancy_title": "GameDev.tv Game Jam May 15th-25th: Free Course for Entering!",
+            "id": 138482,
+            "title": "GameDev.tv Game Jam May 15th-25th: Free Course for Entering!",
+            "slug": "gamedev-tv-game-jam-may-15th-25th-free-course-for-entering",
+            "posts_count": 9,
+            "reply_count": 3,
+            "highest_post_number": 9,
+            "image_url": null,
+            "created_at": "2026-05-10T20:16:24.576Z",
+            "last_posted_at": "2026-12-19T03:31:15.979Z",
+            "bumped": true,
+            "bumped_at": "2026-12-19T03:31:15.979Z",
+            "archetype": "regular",
+            "unseen": false,
+            "pinned": false,
+            "unpinned": null,
+            "visible": true,
+            "closed": false,
+            "archived": false,
+            "bookmarked": null,
+            "liked": null,
+            "has_accepted_answer": false,
+            "last_poster": {
+              "id": 56783,
+              "username": "hooram",
+              "name": "hooram ",
+              "avatar_template": "/letter_avatar_proxy/v4/letter/h/b5e925/{size}.png"
+            }
+          },
+          {
             "fancy_title": "Are there any pros of procedurally generating every asset at runtime?",
             "id": 148494,
             "title": "Are there any pros of procedurally generating every asset at runtime?",
@@ -746,36 +776,6 @@
               "username": "athousandships",
               "name": "AThousandShips",
               "avatar_template": "/user_avatar/forum.godotengine.org/athousandships/{size}/12554_2.png"
-            }
-          },
-          {
-            "fancy_title": "[ SOLVED ] error_string but for HTTPClient Response &amp; HTTPRequest Result Codes",
-            "id": 148691,
-            "title": "[ SOLVED ] error_string but for HTTPClient Response & HTTPRequest Result Codes",
-            "slug": "solved-error-string-but-for-httpclient-response-httprequest-result-codes",
-            "posts_count": 3,
-            "reply_count": 1,
-            "highest_post_number": 3,
-            "image_url": null,
-            "created_at": "2026-12-17T11:53:22.338Z",
-            "last_posted_at": "2026-12-17T13:44:29.692Z",
-            "bumped": true,
-            "bumped_at": "2026-12-17T13:44:29.692Z",
-            "archetype": "regular",
-            "unseen": false,
-            "pinned": false,
-            "unpinned": null,
-            "visible": true,
-            "closed": false,
-            "archived": false,
-            "bookmarked": null,
-            "liked": null,
-            "has_accepted_answer": false,
-            "last_poster": {
-              "id": 57443,
-              "username": "ubejelly",
-              "name": "Jelly ",
-              "avatar_template": "/user_avatar/forum.godotengine.org/ubejelly/{size}/88366_2.png"
             }
           }
         ]
@@ -827,8 +827,8 @@
           "notify_on_staff_accept_solved": "false",
           "empty_box_on_unsolved": "false"
         },
-        "topics_day": 1,
-        "topics_week": 2,
+        "topics_day": 0,
+        "topics_week": 1,
         "topics_month": 4,
         "topics_year": 32,
         "topics_all_time": 169,
